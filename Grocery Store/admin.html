@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grocery Admin Dashboard</title>
+
+    <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+
+<div class="admin-container">
+
+    <!-- Header -->
+    <header class="admin-header">
+        <h1>🛒 Grocery Admin Dashboard</h1>
+        <button class="logout-btn">Logout</button>
+    </header>
+
+    <!-- Dashboard Cards -->
+    <div class="dashboard">
+
+        <div class="card">
+            <h2 id="totalProducts">0</h2>
+            <p>Total Products</p>
+        </div>
+
+        <div class="card">
+            <h2 id="totalStock">0</h2>
+            <p>Total Stock</p>
+        </div>
+
+        <div class="card">
+            <h2 id="categories">0</h2>
+            <p>Categories</p>
+        </div>
+
+        <div class="card">
+            <h2 id="inventoryValue">₹0</h2>
+            <p>Inventory Value</p>
+        </div>
+
+    </div>
+
+    <!-- Add Product Form -->
+    <div class="form-card">
+
+        <h2>Add Product</h2>
+
+        <form id="productForm">
+
+            <input
+                type="text"
+                id="name"
+                placeholder="Product Name"
+                required>
+
+            <input
+                type="number"
+                id="price"
+                placeholder="Price"
+                required>
+
+            <input
+                type="text"
+                id="category"
+                placeholder="Category"
+                required>
+
+            <input
+                type="number"
+                id="quantity"
+                placeholder="Quantity"
+                required>
+
+            <input
+                type="file"
+                id="image"
+                accept="image/*"
+                required>
+
+            <button type="submit">
+                ➕ Add Product
+            </button>
+
+        </form>
+
+    </div>
+
+    <!-- Product Table -->
+
+    <div class="table-card">
+
+        <h2>All Products</h2>
+
+        <table>
+
+            <thead>
+
+                <tr>
+
+                    <th>ID</th>
+                    <th>Image</th>
+                    <th>Name</th>
+                    <th>Price</th>
+                    <th>Category</th>
+                    <th>Stock</th>
+                    <th>Action</th>
+
+                </tr>
+
+            </thead>
+
+            <tbody id="productTable">
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</div>
+
+<script src="admin.js"></script>
+
+</body>
+</html>
