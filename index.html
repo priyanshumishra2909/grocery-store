@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grocery</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+</head>
+<body>
+    <header class="header">
+        <a href="#" class="logo"><i class="fa fa-shopping-basket" aria-hidden="true"></i>grocery</a>
+        <nav class="nvabar">
+            <a href="#home">home</a>
+            <a href="#features">features</a>
+            <a href="#products">products</a>
+            <a href="#categories">categories</a>
+            <a href="#review">review</a>
+            <a href="#blogs">blogs</a>
+        </nav>
+
+        <div class="icons">
+            <div class="fa fa-bars" id="menu-btn"></div>
+            <div class="fa fa-search" id="search-btn"></div>
+            <div class="fa fa-shopping-cart" id="cart-btn"></div>
+            <div class="fa fa-user" id="login-btn"></div>
+        </div>
+
+        <form class="search-form">
+            <input type="search" id="search-box" placeholder="Search here .....">
+            <label for="search-box" class="fa fa-search"></label>
+        </form>
+
+        <div class="shopping-cart">
+            <div class="total"> Total : ₹0.00 </div>
+            <a href="#" class="btn" id="checkout-btn">checkout</a>
+        </div>
+
+        <form action="#" class="login-from">
+            <h3>login now</h3>
+            <input type="email" placeholder="Enter your email" class="box">
+            <input type="password" placeholder="Enter your password" class="box">
+            <p>Forget Your Password<a href="#">Click Here</a></p>
+            <p>Don't Have an Account<a href="#">Create</a></p>
+            <input type="submit" value="Login Now" class="btn">
+        </form>
+    </header>
+
+    <section class="home" id="home">
+        <div class="content">
+            <h3>Fresh And <span>Organic</span> Produts For You</h3>
+            <p></p>
+            <a href="#" class="btn">shop now</a>
+        </div>
+    </section>
+
+    <section class="features" id="features">
+        <h1 class="heading">our <span>features</span></h1>
+        <div class="box-container">
+            <div class="box">
+                <img src="image/feature-img-1.png">
+                <h3>fresh and organic</h3>
+                <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry</p>
+                <a href="#" class="btn">read more</a>
+            </div>
+            <div class="box">
+                <img src="image/feature-img-2.png">
+                <h3>fresh and organic</h3>
+                <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry</p>
+                <a href="#" class="btn">read more</a>
+            </div>
+            <div class="box">
+                <img src="image/feature-img-3.png">
+                <h3>fresh and organic</h3>
+                <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry</p>
+                <a href="#" class="btn">read more</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="products" id="products">
+
+    <h1 class="heading">our <span>products</span></h1>
+
+    <div class="swiper product-slider">
+
+        <div class="swiper-wrapper" id="productsContainer">
+
+        </div>
+
+    </div>
+
+</section>
+    <section class="categories" id="categories">
+        <h1 class="heading">product <span>categories</span></h1>
+        <div class="box-container">
+            <div class="box">
+                <img src="image/cat-1.png">
+                <h3>Vegetables</h3>
+                <p>Upto 45% Off</p>
+                <a href="#" class="btn">shop now</a>
+            </div> 
+            <div class="box">
+                <img src="image/cat-2.png">
+                <h3>Fresh Fruits</h3>
+                <p>Upto 45% Off</p>
+                <a href="#" class="btn">shop now</a>
+            </div> 
+            <div class="box">
+                <img src="image/cat-3.png">
+                <h3>Dairy Products</h3>
+                <p>Upto 45% Off</p>
+                <a href="#" class="btn">shop now</a>
+            </div> 
+            <div class="box">
+                <img src="image/cat-4.png">
+                <h3>Fresh Meat</h3>
+                <p>Upto 45% Off</p>
+                <a href="#" class="btn">shop now</a>
+            </div> 
+        </div>
+    </section>
+
+    <section class="review" id="review">
+        <h1 class="heading">Customer's <span>Review</span></h1>
+        <div class="swiper review-slider">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide box">
+                    <img src="image/pic-1.png">
+                    <p>Lorem Ipsum is simply dummy text of the printing and typesetting lorem Ipsum is simply dummy text of the printing and typesetting industry</p>
+                    <h3>John</h3>
+                    <div class="stars">
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star-half"></i>
+                    </div>
+                </div>
+                <div class="swiper-slide box">
+                    <img src="image/pic-2.png">
+                    <p>Lorem Ipsum is simply dummy text of the printing and typesetting lorem Ipsum is simply dummy text of the printing and typesetting industry</p>
+                    <h3>John</h3>
+                    <div class="stars">
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star-half"></i>
+                    </div>
+                </div>
+                <div class="swiper-slide box">
+                    <img src="image/pic-3.png">
+                    <p>Lorem Ipsum is simply dummy text of the printing and typesetting lorem Ipsum is simply dummy text of the printing and typesetting industry</p>
+                    <h3>John</h3>
+                    <div class="stars">
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star-half"></i>
+                    </div>
+                </div>
+                <div class="swiper-slide box">
+                    <img src="image/pic-4.png">
+                    <p>Lorem Ipsum is simply dummy text of the printing and typesetting lorem Ipsum is simply dummy text of the printing and typesetting industry</p>
+                    <h3>John</h3>
+                    <div class="stars">
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star-half"></i>
+                    </div>
+                </div>
+            </div>           
+        </div>
+    </section>
+
+    <section class="blogs" id="blogs">
+        <h1 class="heading">Our<span>Blogs</span></h1>
+        <div class="box-container">
+            <div class="box">
+                <img src="image/blog-1.jpg">
+                <div class="content">
+                    <div class="icons">
+                        <a href="#"><i class="fa fa-user"></i> By User</a>
+                        <a href="#"><i class="fa fa-calendar"></i> 1st May, 2023</a>
+                    </div>
+                    <h3>Fresh and Organic Vegetables and Fruits</h3>
+                    <p>Lorem Ipsum is simply dummy text of the printing and typesetting industryLorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+                    <a href="#" class="btn">read more</a>
+                </div>    
+            </div>
+            <div class="box">
+                <img src="image/blog-2.jpg">
+                <div class="content">
+                    <div class="icons">
+                        <a href="#"><i class="fa fa-user"></i> By User</a>
+                        <a href="#"><i class="fa fa-calendar"></i> 1st May, 2023</a>
+                    </div>
+                    <h3>Fresh and Organic Vegetables and Fruits</h3>
+                    <p>Lorem Ipsum is simply dummy text of the printing and typesetting industryLorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+                    <a href="#" class="btn">read more</a>
+                </div>    
+            </div>
+            <div class="box">
+                <img src="image/blog-3.jpg">
+                <div class="content">
+                    <div class="icons">
+                        <a href="#"><i class="fa fa-user"></i> By User</a>
+                        <a href="#"><i class="fa fa-calendar"></i> 1st May, 2023</a>
+                    </div>
+                    <h3>Fresh and Organic Vegetables and Fruits</h3>
+                    <p>Lorem Ipsum is simply dummy text of the printing and typesetting industryLorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+                    <a href="#" class="btn">read more</a>
+                </div>    
+            </div>
+        </div>
+    </section>
+
+    <div class="payment-modal" id="paymentModal" style="position: fixed; top: 0; left: 0; width: 100%; height: 100%; background-color: rgba(0, 0, 0, 0.6); z-index: 9999; display: none; justify-content: center; align-items: center; padding: 2rem;">
+        <div class="modal-content" style="background: #fff; padding: 3rem; border-radius: 1rem; max-width: 450px; width: 100%; text-align: center; box-shadow: 0 .5rem 1.5rem rgba(0,0,0,0.2);">
+            <h2 style="font-size: 2.5rem; color: #130f40; margin-bottom: 1rem;">Scan & Pay</h2>
+            <p style="font-size: 1.4rem; color: #666; margin-bottom: 2rem; line-height: 1.6;">Please scan this QR code using any UPI app (PhonePe, Google Pay, Paytm)</p>
+            
+            <div class="qr-container" style="background: #f7f9fc; padding: 1.5rem; border-radius: .5rem; display: inline-block; margin-bottom: 2rem; border: 1px solid #eee;">
+                <img src="" alt="UPI QR Code" class="qr-image" style="width: 200px; height: 200px; display: block;"> 
+            </div>
+
+            <div class="modal-total" id="modalTotal" style="font-size: 2rem; font-weight: bold; color: #ff7800; margin-bottom: 2.5rem;">Total Amount: ₹0.00</div>
+
+            <div class="modal-buttons" style="display: flex; flex-direction: column; gap: 1.5rem;">
+                <button type="button" class="btn success-btn" id="paymentSuccessBtn" style="width: 100%; padding: 1rem 3rem; font-size: 1.6rem; border-radius: .5rem; cursor: pointer; text-align: center; border: none; background: #27ae60; color: #fff;">Successful</button>
+                <button type="button" class="btn cancel-btn" id="paymentCancelBtn" style="width: 100%; padding: 1rem 3rem; font-size: 1.6rem; border-radius: .5rem; cursor: pointer; text-align: center; border: none; background: #e74c3c; color: #fff;">Cancel</button>
+            </div>
+        </div>
+    </div>
+    
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
